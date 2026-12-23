@@ -4,7 +4,7 @@ A minimal Node.js example that streams responses from Hostlinku's **Direct GPU I
 
 ## Run it locally
 
-Clone this repository and use Node.js 22 or newer. Create an API key in the [Hostlinku Console](https://console.hostlinku.com/) and pick an active streaming model (for example `deepseek-v4-1-flash` or `glm-5-3-flash`) from [Models & Pricing](https://hostlinku.com/pricing) or the [Models Guide](https://docs.hostlinku.com/models).
+Clone this repository and use Node.js 22 or newer. Create an API key in the [Hostlinku Console](https://console.hostlinku.cloud/) and pick an active streaming model (for example `deepseek-v4-1-flash` or `glm-5-3-flash`) from [Models & Pricing](https://hostlinku.com/pricing) or the [Models Guide](https://docs.hostlinku.com/models).
 
 ```sh
 # Bash
