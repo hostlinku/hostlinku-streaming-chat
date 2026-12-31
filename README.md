@@ -1,6 +1,6 @@
 # Hostlinku Streaming Chat
 
-A minimal Node.js example that streams responses from Hostlinku's **Direct GPU Inference (Dedicated)** and **Performance** models to a browser with server-sent events (SSE). Uses built-in Node.js modules and a plain HTML page.
+A minimal Node.js example that streams responses from Hostlinku models in the **Priority**, **Performance**, or **Serverless** service modes to a browser with server-sent events (SSE). Uses built-in Node.js modules and a plain HTML page.
 
 ## Run it locally
 
